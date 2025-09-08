@@ -1,0 +1,21 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "API Gestión de Libros",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/libros": {
+      "get": { "summary": "Listar libros", "responses": { "200": { "description": "OK" } } },
+      "post": { "summary": "Crear libro", "responses": { "201": { "description": "Creado" } } }
+    },
+    "/api/libros/{id}": {
+      "get": { "summary": "Obtener libro", "responses": { "200": { "description": "OK" }, "404": { "description": "No encontrado" } } },
+      "put": { "summary": "Actualizar libro", "responses": { "200": { "description": "OK" }, "404": { "description": "No encontrado" } } },
+      "delete": { "summary": "Eliminar libro", "responses": { "200": { "description": "OK" }, "404": { "description": "No encontrado" } } }
+    },
+    "/api/usuarios/login": {
+      "post": { "summary": "Login usuario", "responses": { "200": { "description": "OK" }, "400": { "description": "Error" } } }
+    }
+  }
+}

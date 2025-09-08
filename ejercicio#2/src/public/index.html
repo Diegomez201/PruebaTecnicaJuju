@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Gestión de Libros</title>
+  <style>body{font-family:sans-serif;max-width:600px;margin:auto;padding:2em;}input,button{margin:0.5em 0;}</style>
+</head>
+<body>
+  <h1>Gestión de Libros</h1>
+  <div id="login">
+    <h2>Login</h2>
+    <input id="user" placeholder="Usuario"><br>
+    <input id="pass" type="password" placeholder="Contraseña"><br>
+    <button onclick="login()">Entrar</button>
+    <div id="loginMsg"></div>
+  </div>
+  <div id="app" style="display:none">
+    <button onclick="logout()">Salir</button>
+    <h2>Libros</h2>
+    <ul id="libros"></ul>
+    <h3>Agregar Libro</h3>
+    <input id="titulo" placeholder="Título">
+    <input id="autor" placeholder="Autor">
+    <input id="anio" placeholder="Año" type="number">
+    <select id="estado"><option>disponible</option><option>reservado</option></select>
+    <button onclick="agregarLibro()">Agregar</button>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
